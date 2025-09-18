@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>test01</title>
+    <style>
+      /* กำหนด Breake Point */
+      /* Smrat Phone */
+      /* max-width = ไม่มากกว่า */
+      @media screen and (max-width: 768px) {
+        h1 {
+          color: red;
+        }
+        span{
+            font-size: 5rem;
+            background-color: red;
+        }
+      }
+      /* min-width = ไม่น้อยกว่า */
+      /* Tablet */
+      @media screen and (min-width: 769px) and (max-width: 1279px) {
+        h1 {
+          color: green;
+        }
+        span{
+            font-size: 3rem;
+            background-color: green;
+        }
+      }
+
+      /* Desktop */
+      @media screen and (min-width: 1280px) {
+        h1 {
+          color: blue;
+        }
+        span{
+            font-size: 1rem;
+            background-color: blue;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Responsive Wed -->
+    <h1>Hello, Welcome to Thailand</h1>
+    <span>IoT-SAU</span>
+  </body>
+</html>
